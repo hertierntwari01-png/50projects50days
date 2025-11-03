@@ -1,0 +1,5 @@
+https://github.com/bradtraversy/50projects50days
+tasks:create a new branch in your github repository.
+find one of the projects and clone it to your local repository
+create a new file called homework.txt and write this homework on it
+push the whole contents on your new branch
